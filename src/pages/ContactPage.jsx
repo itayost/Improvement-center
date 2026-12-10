@@ -37,7 +37,7 @@ export default function ContactPage() {
                             <WhatsAppIcon size={24} />
                             <div>
                                 
-                                <a href="https://wa.me/972504776665" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('contact_page')}>050-477-6665</a>
+                                <a href="https://wa.me/972526316060" target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppClick('contact_page')}>052-631-60-60</a>
                             </div>
                         </div>
                         <div className="method">

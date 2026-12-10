@@ -140,7 +140,7 @@ export default function ServicesPage() {
                     <h3>רוצים להתחיל?</h3>
                     <p>המפגש הראשון כולל מבדק הערכה מקיף</p>
                     <div className="cta-buttons">
-                        <a href="tel:050-477-6665" className="btn btn-secondary cta-call-btn" onClick={() => trackPhoneClick('services_page')}>
+                        <a href="tel:052-631-60-60" className="btn btn-secondary cta-call-btn" onClick={() => trackPhoneClick('services_page')}>
                             <Phone size={20} />
                             חייגו עכשיו
                         </a>

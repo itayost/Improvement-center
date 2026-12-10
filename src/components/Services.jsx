@@ -76,7 +76,7 @@ export default function Services() {
               המערכת פשוטה, נגישה, מותאמת במיוחד לגיל השלישי,
               ומשלימה את העבודה בבית כחלק מתהליך ליווי רציף.
             </p>
-            <a href="https://wa.me/972504776665" target="_blank" rel="noopener noreferrer" className="text-link" onClick={() => trackWhatsAppClick('services')}><WhatsAppIcon size={16} /> התחילו עכשיו</a>
+            <a href="https://wa.me/972526316060" target="_blank" rel="noopener noreferrer" className="text-link" onClick={() => trackWhatsAppClick('services')}><WhatsAppIcon size={16} /> התחילו עכשיו</a>
           </div>
 
           {/* Image Card */}
