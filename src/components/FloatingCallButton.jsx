@@ -5,7 +5,7 @@ import { trackPhoneClick } from '../utils/analytics';
 export default function FloatingCallButton() {
   return (
     <>
-      <a href="tel:050-477-6665" className="floating-call-btn" aria-label="התקשרו אלינו" onClick={() => trackPhoneClick('floating_button')}>
+      <a href="tel:052-631-60-60" className="floating-call-btn" aria-label="התקשרו אלינו" onClick={() => trackPhoneClick('floating_button')}>
         <Phone size={28} />
       </a>
       <style>{`

@@ -46,7 +46,7 @@ export default function Footer() {
                         </li>
                         <li>
                             <WhatsAppIcon size={18} />
-                            <a href="https://wa.me/972504776665" style={{color: '#e2e8f0'}} onClick={() => trackWhatsAppClick('footer')}>050-477-6665 (WhatsApp)</a>
+                            <a href="https://wa.me/972526316060" style={{color: '#e2e8f0'}} onClick={() => trackWhatsAppClick('footer')}>052-631-60-60 (WhatsApp)</a>
                         </li>
                         <li>
                             <Mail size={18} />

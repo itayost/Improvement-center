@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '972504776665';
+export const WHATSAPP_NUMBER = '972526316060';
 
 export const WHATSAPP_MESSAGES = {
     general: 'היי, הגעתי מהאתר ואני מעוניין לדעת עוד על הערכת תפקוד',
